@@ -1,19 +1,19 @@
 {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/catnet-io/catnet/releases/download/v0.5.0/catnet_Windows_x86_64.zip",
+            "url": "https://github.com/catnet-io/catnet/releases/download/v0.5.1/catnet_Windows_x86_64.zip",
             "bin": [
                 "catnet.exe"
             ],
-            "hash": "22c2d3a8c4424ea3d888260c02665ed5d7486f5b55c84cbca2ef8c4d496e2e8a"
+            "hash": "cd64e92855db30813a38b30912d48b6052efa95ba61158f65642d064af39da9f"
         },
         "arm64": {
-            "url": "https://github.com/catnet-io/catnet/releases/download/v0.5.0/catnet_Windows_arm64.zip",
+            "url": "https://github.com/catnet-io/catnet/releases/download/v0.5.1/catnet_Windows_arm64.zip",
             "bin": [
                 "catnet.exe"
             ],
-            "hash": "ae589f6f9fd5aacbf72ca92844a05998899d14e1ab3901a3039cfb3b37f0108d"
+            "hash": "41c1cc39699ee14be368cef002a20936bc6e8df91a2b1c5154d011f49022c1dc"
         }
     },
     "homepage": "https://github.com/catnet-io/catnet",
