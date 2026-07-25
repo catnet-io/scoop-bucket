@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/catnet-io/tui/releases/download/v0.1.1/catnet-tui_0.1.1_windows_amd64.zip",
+            "bin": [
+                "catnet-tui.exe"
+            ],
+            "hash": "f950506ece5042c3ed0db52f0f98727e0c2445f239c0047fc75d4394e109e1de"
+        },
+        "arm64": {
+            "url": "https://github.com/catnet-io/tui/releases/download/v0.1.1/catnet-tui_0.1.1_windows_arm64.zip",
+            "bin": [
+                "catnet-tui.exe"
+            ],
+            "hash": "d316ed1fec4c6d19276591e7e07f60e8a4541d79f5cd7a543153f6e492659295"
+        }
+    },
+    "homepage": "https://github.com/catnet-io/tui",
+    "license": "MIT",
+    "description": "Terminal UI scanner frontend for CatNet"
+}
