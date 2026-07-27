@@ -1,19 +1,19 @@
 {
-    "version": "0.1.1",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/catnet-io/tui/releases/download/v0.1.1/catnet-tui_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/catnet-io/tui/releases/download/v0.2.0/catnet-tui_0.2.0_windows_amd64.zip",
             "bin": [
                 "catnet-tui.exe"
             ],
-            "hash": "f950506ece5042c3ed0db52f0f98727e0c2445f239c0047fc75d4394e109e1de"
+            "hash": "95457bc528d3bdd1033f175bc6d4dedbee90b6668cbc648a097c14ec3aba3c5b"
         },
         "arm64": {
-            "url": "https://github.com/catnet-io/tui/releases/download/v0.1.1/catnet-tui_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/catnet-io/tui/releases/download/v0.2.0/catnet-tui_0.2.0_windows_arm64.zip",
             "bin": [
                 "catnet-tui.exe"
             ],
-            "hash": "d316ed1fec4c6d19276591e7e07f60e8a4541d79f5cd7a543153f6e492659295"
+            "hash": "44a457402d157ed2118d467e54c6ce6e3c6e99161c885fcf3b23c7363d61d3a4"
         }
     },
     "homepage": "https://github.com/catnet-io/tui",
