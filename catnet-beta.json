@@ -1,0 +1,22 @@
+{
+    "version": "0.7.0-rc.2",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/catnet-io/catnet/releases/download/v0.7.0-rc.2/catnet_Windows_x86_64.zip",
+            "bin": [
+                "catnet.exe"
+            ],
+            "hash": "35d1f5903dd731fd05207b5c2f196fa7c2c55d80ec329d1d737a42dd83158496"
+        },
+        "arm64": {
+            "url": "https://github.com/catnet-io/catnet/releases/download/v0.7.0-rc.2/catnet_Windows_arm64.zip",
+            "bin": [
+                "catnet.exe"
+            ],
+            "hash": "8ac749368a8bfd5e36d5ce5e27b6775e293164577ee16ebb5eca506af81b7234"
+        }
+    },
+    "homepage": "https://github.com/catnet-io/catnet",
+    "license": "MIT",
+    "description": "Scriptable network scanner CLI frontend. Part of the CatNet ecosystem (beta channel)"
+}

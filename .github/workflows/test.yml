@@ -1,0 +1,41 @@
+name: Test packages
+
+# Runs for each release too, because GoReleaser pushes the manifests to main.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+jobs:
+  test:
+    name: ${{ matrix.system }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { system: Windows x86_64, os: windows-latest }
+          - { system: Windows arm64, os: windows-11-arm }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ScoopInstaller/Install
+          ref: e983215f03f87e63e341337fe106fb5fc9c35bd1
+          path: .scoop-installer
+          persist-credentials: false
+      - name: Install Scoop
+        shell: pwsh
+        run: |
+          .\.scoop-installer\install.ps1 -RunAsAdmin
+          "$HOME\scoop\shims" >> $env:GITHUB_PATH
+      - name: Install, run, and remove every package
+        shell: pwsh
+        run: .\scripts\test-packages.ps1
